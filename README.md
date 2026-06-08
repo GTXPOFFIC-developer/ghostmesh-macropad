@@ -38,6 +38,8 @@ A custom 4-key macropad built for the Hack Club Hackpad mission. Designed as a c
 | SSD1306 0.91" OLED (4-pin) | 1 | J1, device display |
 | PCB | 1 | JLCPCB |
 | 3D Printed Case | 1 | Printing Legion |
+|Soldering Iron | 1 | A Cheap One also works|
+|Soldering wire | 2 | same notes|
 
 ## Firmware
 Uses KMK firmware (CircuitPython). Flash by holding BOOT button on XIAO while plugging USB, then drag and drop `main.py`.
