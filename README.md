@@ -14,13 +14,16 @@ A custom 4-key macropad built for the Hack Club Hackpad mission. Designed as a c
 <img width="1920" height="1080" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/52660d50-3530-45e0-a900-25c2371aa0aa" />
 
 ### Schematic
-*(Add screenshot of schematic here)*
+<img width="1920" height="1080" alt="Screenshot (5)" src="https://github.com/user-attachments/assets/fb3630db-1344-4f59-bb6b-e6f253c6d7dd" />
+
 
 ### PCB
-*(Add screenshot of PCB here)*
+<img width="1920" height="1080" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/cf916361-a845-4096-84df-5d4b5867ccae" />
+
 
 ### Case
-*(Add screenshot of case here)*
+<img width="1920" height="1080" alt="Screenshot (6)" src="https://github.com/user-attachments/assets/f975b3ee-345d-4a0f-a6f7-0f969edd6898" />
+
 
 ## BOM (Bill of Materials)
 
